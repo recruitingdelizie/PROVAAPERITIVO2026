@@ -242,8 +242,8 @@ const HomeScreen = ({ setView, openMenu }) => (
   const vipTables=tables.filter(t=>t.area==='vip');
   const [nearby,setNearby]=useState('');
   const [nearbyEnabled,setNearbyEnabled]=useState(false);
-  const full=n=>area==='vip'?vipTables.length>=3:tables.filter(t=>t.area!=='vip').length>=66;
-  const freeVipSlots=[1,2,3].filter(n=>!vipTables.some(t=>Number(t.vipSlot)===n));
+  const full=()=>false;
+
   useEffect(()=>{window.scrollTo(0,0)},[step]);
   const [tableSize, setTableSize] = useState(null);
   const [selectedTable, setSelectedTable] = useState('');
